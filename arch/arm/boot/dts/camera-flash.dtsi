@@ -1,0 +1,32 @@
+/*
+ * Copyright (c) 2012-2013, The Linux Foundation. All rights reserved.
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License version 2 and
+ * only version 2 as published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ */
+
+&soc {
+
+    led_flash0: qcom,camera-led-flash {
+        cell-index = <0>;
+        compatible = "qcom,camera-led-flash";
+        qcom,flash-type = <3>;
+        qcom,flash-source = <&camera_flash>;
+        qcom,torch-source = <&camera_flash>;
+    };
+
+    led_flash_front: qcom,camera-led-flash-front {
+        cell-index = <1>;
+        compatible = "qcom,camera-led-flash";
+        qcom,flash-type = <3>;
+        qcom,flash-source = <&camera_flash_front>;
+        qcom,torch-source = <&camera_flash_front>;
+    };
+
+};

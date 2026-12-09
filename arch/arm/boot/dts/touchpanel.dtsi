@@ -1,0 +1,20 @@
+&soc {
+	i2c@f9923000{
+		himax@4a{
+			compatible = "himax,hx8526";
+			reg = <0x4a>;
+			interrupt-parent = <&msmgpio>;
+			interrupts = <1 0x2>;
+			vdd-supply = <&pm8110_l19>;
+			vcc_i2c-supply = <&pm8110_l14>;
+			himax,family-id = <0x06>;
+			himax,reset-gpio = <&msmgpio 0 0x00>;
+			himax,irq-gpio = <&msmgpio 1 0x00>;
+			himax,display-coords = <0 0 480 800>;
+			himax,panel-coords = <0 0 480 800>;
+			himax,button-map= <158 102 139>;
+			himax,no-force-update;
+			himax,i2c-pull-up;
+		};
+	};
+};
